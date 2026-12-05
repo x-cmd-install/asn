@@ -1,5 +1,5 @@
-- repo: devuan_unstable
-  subrepo: unstable/main
+- repo: parrot
+  subrepo: parrot/main
   srcname: asn
   binnames:
     - asn
@@ -11,19 +11,82 @@
     - marcosrcarvalho42@gmail.com
   categories:
     - misc
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
+- repo: parrot
+  subrepo: parrot-updates/main
   srcname: asn
   binnames:
     - asn
   visiblename: asn
   version: 0.78.0
-  origversion: 0.78.0-1build1
+  origversion: 0.78.0-1
   status: outdated
   maintainers:
     - marcosrcarvalho42@gmail.com
   categories:
-    - universe/misc
+    - misc
+- repo: kali_rolling
+  subrepo: main
+  srcname: asn
+  binnames:
+    - asn
+  visiblename: asn
+  version: 0.78.0
+  origversion: 0.78.0-1
+  status: outdated
+  maintainers:
+    - marcosrcarvalho42@gmail.com
+  categories:
+    - misc
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: asn
+  binnames:
+    - asn
+  visiblename: asn
+  version: 0.78.0
+  origversion: 0.78.0-1
+  status: outdated
+  maintainers:
+    - marcosrcarvalho42@gmail.com
+  categories:
+    - net
+- repo: raspbian_stable
+  subrepo: main
+  srcname: asn
+  binnames:
+    - asn
+  visiblename: asn
+  version: 0.78.0
+  origversion: 0.78.0-1
+  status: outdated
+  maintainers:
+    - marcosrcarvalho42@gmail.com
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: asn
+  binnames:
+    - asn
+  visiblename: asn
+  version: 0.78.0
+  origversion: 0.78.0-1
+  status: outdated
+  maintainers:
+    - marcosrcarvalho42@gmail.com
+  categories:
+    - misc
+- repo: nix_stable_24_05
+  srcname: asn
+  visiblename: asn
+  version: 0.76.1
+  origversion: null
+  status: outdated
+  summary: OSINT command line tool for investigating network data
+  maintainers:
+    - '"^"@regexmail.net'
+  licenses:
+    - MIT
 - repo: alpine_3_19
   subrepo: community
   srcname: asn
@@ -37,6 +100,13 @@
     - fcolista@alpinelinux.org
   licenses:
     - MIT
+- repo: homebrew
+  srcname: asn
+  visiblename: asn
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Organization lookup and server tool (ASN / IPv4 / IPv6 / Prefix / AS Path)
 - repo: alpine_3_20
   subrepo: community
   srcname: asn
@@ -189,22 +259,8 @@
     - marcosrcarvalho42@gmail.com
   categories:
     - misc
-- repo: homebrew
-  srcname: asn
-  visiblename: asn
-  version: 0.83.0
-  origversion: null
-  status: newest
-  summary: Organization lookup and server tool (ASN / IPv4 / IPv6 / Prefix / AS Path)
-- repo: homebrew
-  srcname: asn
-  visiblename: asn
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Organization lookup and server tool (ASN / IPv4 / IPv6 / Prefix / AS Path)
-- repo: kali_rolling
-  subrepo: main
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: asn
   binnames:
     - asn
@@ -216,17 +272,13 @@
     - marcosrcarvalho42@gmail.com
   categories:
     - misc
-- repo: nix_stable_24_05
+- repo: homebrew
   srcname: asn
   visiblename: asn
-  version: 0.76.1
+  version: 0.83.0
   origversion: null
-  status: outdated
-  summary: OSINT command line tool for investigating network data
-  maintainers:
-    - '"^"@regexmail.net'
-  licenses:
-    - MIT
+  status: newest
+  summary: Organization lookup and server tool (ASN / IPv4 / IPv6 / Prefix / AS Path)
 - repo: nix_stable_24_11
   srcname: asn
   visiblename: asn
@@ -271,6 +323,17 @@
     - '"^"@regexmail.net'
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: asn
+  visiblename: asn
+  version: 0.83.0
+  origversion: null
+  status: newest
+  summary: OSINT command line tool for investigating network data
+  maintainers:
+    - '"^"@regexmail.net'
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: asn
   visiblename: asn
@@ -282,71 +345,6 @@
     - '"^"@regexmail.net'
   licenses:
     - MIT
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: asn
-  binnames:
-    - asn
-  visiblename: asn
-  version: 0.78.0
-  origversion: 0.78.0-1
-  status: outdated
-  maintainers:
-    - marcosrcarvalho42@gmail.com
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: asn
-  binnames:
-    - asn
-  visiblename: asn
-  version: 0.78.0
-  origversion: 0.78.0-1
-  status: outdated
-  maintainers:
-    - marcosrcarvalho42@gmail.com
-  categories:
-    - misc
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: asn
-  binnames:
-    - asn
-  visiblename: asn
-  version: 0.78.0
-  origversion: 0.78.0-1
-  status: outdated
-  maintainers:
-    - marcosrcarvalho42@gmail.com
-  categories:
-    - net
-- repo: raspbian_stable
-  subrepo: main
-  srcname: asn
-  binnames:
-    - asn
-  visiblename: asn
-  version: 0.78.0
-  origversion: 0.78.0-1
-  status: outdated
-  maintainers:
-    - marcosrcarvalho42@gmail.com
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: asn
-  binnames:
-    - asn
-  visiblename: asn
-  version: 0.78.0
-  origversion: 0.78.0-1
-  status: outdated
-  maintainers:
-    - marcosrcarvalho42@gmail.com
-  categories:
-    - misc
 - repo: ubuntu_24_04
   subrepo: noble/universe
   srcname: asn
@@ -401,6 +399,19 @@
     - universe/misc
 - repo: ubuntu_26_10
   subrepo: stonking/universe
+  srcname: asn
+  binnames:
+    - asn
+  visiblename: asn
+  version: 0.78.0
+  origversion: 0.78.0-1build1
+  status: outdated
+  maintainers:
+    - marcosrcarvalho42@gmail.com
+  categories:
+    - universe/misc
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
   srcname: asn
   binnames:
     - asn
