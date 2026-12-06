@@ -45,27 +45,12 @@ x install asn
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-06 | 2 | 1 | 1 | 1 | 1 | 4 |
-| last180d | 2026-06-08 | 3 | 1 | 1 | 3 | 1 | 7 |
-| 360d | 2025-12-10 | 6 | 1 | 2 | 8 | 2 | 12 |
-| last720d | 2024-12-15 | 10 | 7 | 2 | 19 | 3 | 28 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/asn) 上共有 **35** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**29** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.78.0` | ⚠️ outdated |
-| Debian 14 | `0.78.0` | ⚠️ outdated |
-| Debian 13 | `0.78.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.78.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.75.3` | ⚠️ outdated |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `0.83.0` | ✅ latest |
-| Alpine edge | `0.83.0` | ✅ latest |
+| 30d | 2026-11-06 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 2 | 1 | 1 | 1 | 1 | 0 |
+| last180d | 2026-06-09 | 3 | 1 | 1 | 3 | 1 | 0 |
+| 360d | 2025-12-11 | 6 | 1 | 2 | 8 | 2 | 0 |
+| last720d | 2024-12-16 | 10 | 7 | 2 | 19 | 3 | 28 |
 
 ## 改进这些数据
 
@@ -76,4 +61,4 @@ asn 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T08:18:52Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T08:04:44Z._

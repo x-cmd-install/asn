@@ -45,27 +45,12 @@ Total: **4,110** lines of code across **4** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-06 | 2 | 1 | 1 | 1 | 1 | 4 |
-| last180d | 2026-06-08 | 3 | 1 | 1 | 3 | 1 | 7 |
-| 360d | 2025-12-10 | 6 | 1 | 2 | 8 | 2 | 12 |
-| last720d | 2024-12-15 | 10 | 7 | 2 | 19 | 3 | 28 |
-
-## Distribution status
-
-Reported by **35** distros on [repology.org](https://repology.org/project/asn). **4** are ✅ on the latest upstream release, **29** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.78.0` | ⚠️ outdated |
-| Debian 14 | `0.78.0` | ⚠️ outdated |
-| Debian 13 | `0.78.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.78.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.75.3` | ⚠️ outdated |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `0.83.0` | ✅ latest |
-| Alpine edge | `0.83.0` | ✅ latest |
+| 30d | 2026-11-06 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 2 | 1 | 1 | 1 | 1 | 0 |
+| last180d | 2026-06-09 | 3 | 1 | 1 | 3 | 1 | 0 |
+| 360d | 2025-12-11 | 6 | 1 | 2 | 8 | 2 | 0 |
+| last720d | 2024-12-16 | 10 | 7 | 2 | 19 | 3 | 28 |
 
 ## Improve this data
 
@@ -76,4 +61,4 @@ Install metadata for asn lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:18:52Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:04:44Z._
