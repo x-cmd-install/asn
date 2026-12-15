@@ -35,22 +35,22 @@ Total: **4,112** lines of code across **4** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,960 · **Forks**: 202 · **Open issues**: 74 · **Contributors**: 13
+- **Stars**: 1,961 · **Forks**: 203 · **Open issues**: 74 · **Contributors**: 13
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 28 · **Open PRs**: 3 · **Closed issues**: 71 · **Open issues**: 3 · **Commits**: 177
+- **Releases**: 23 · **Merged PRs**: 28 · **Open PRs**: 4 · **Closed issues**: 71 · **Open issues**: 3 · **Commits**: 177
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 1 | 1 | 0 | 1 | 1 |
-| last60d | 2026-10-14 | 0 | 1 | 2 | 0 | 1 | 1 |
-| 90d | 2026-09-14 | 1 | 1 | 2 | 0 | 2 | 3 |
-| last180d | 2026-06-16 | 3 | 2 | 2 | 2 | 2 | 7 |
-| 360d | 2025-12-18 | 6 | 2 | 3 | 8 | 3 | 13 |
-| last720d | 2024-12-23 | 10 | 8 | 3 | 20 | 3 | 29 |
+| 30d | 2026-11-15 | 0 | 1 | 2 | 0 | 1 | 1 |
+| last60d | 2026-10-16 | 0 | 1 | 3 | 0 | 1 | 1 |
+| 90d | 2026-09-16 | 1 | 1 | 3 | 0 | 2 | 3 |
+| last180d | 2026-06-18 | 3 | 2 | 3 | 2 | 2 | 7 |
+| 360d | 2025-12-20 | 6 | 2 | 4 | 8 | 3 | 13 |
+| last720d | 2024-12-25 | 10 | 8 | 4 | 20 | 3 | 29 |
 
 ## Improve this data
 
@@ -61,4 +61,4 @@ Install metadata for asn lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:41:13Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:18:56Z._
